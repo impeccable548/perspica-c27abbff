@@ -1,23 +1,29 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Perspica — Agent-powered project intelligence" },
+      { name: "description", content: "AI agents that research, monitor and score web2 and web3 projects." },
+      { property: "og:title", content: "Perspica — Agent-powered project intelligence" },
+      { property: "og:description", content: "AI agents that research, monitor and score web2 and web3 projects." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="flex min-h-screen flex-col items-center justify-center bg-background px-6 text-center">
+      <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground">Perspica</p>
+      <h1 className="mt-4 max-w-3xl text-5xl font-semibold text-foreground">
+        Agent-powered intelligence for web2 and web3 projects
+      </h1>
+      <p className="mt-6 max-w-xl text-lg text-muted-foreground">
+        Research, monitor and understand any project, on-chain or off, with AI agents.
+      </p>
+    </main>
   );
 }
