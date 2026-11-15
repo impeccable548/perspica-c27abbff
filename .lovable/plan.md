@@ -6,8 +6,8 @@
 - Keep the existing TanStack stack and design-system setup; add app-specific route metadata.
 
 ## Verify
-- Run the relevant tests and preview build checks.
-- Exercise the page and the decoder with valid, missing, and short signatures; confirm the displayed result and API errors.
+- Run relevant tests and preview build checks.
+- Exercise the page and decoder with valid, missing, and short signatures; confirm the displayed result and API errors.
 
 ## Scope
 - The repository contains no database, user accounts, uploaded data, or live chain/AI provider. Do not invent those capabilities or claim live transaction analysis.
