@@ -1,0 +1,3 @@
+- [ ] Port Perspica’s responsive decoder experience and preserve its current visual design.
+- [ ] Recreate and verify the stateless `POST /api/decode` behavior.
+- [ ] Check route metadata, relevant tests, and the final preview build.
