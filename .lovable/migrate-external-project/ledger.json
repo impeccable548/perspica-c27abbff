@@ -1,13 +1,13 @@
 {
   "source": "https://github.com/impeccable548/Perspica",
   "capabilities": [
-    { "capability": "application code and routes", "source": "public GitHub repository", "outcome": "Recreate the Next.js app in the existing TanStack project, including the transaction decoder UI and POST /api/decode contract", "status": "in_progress", "next_action": "Port UI and mock decode endpoint; verify preview and response behavior" },
+    { "capability": "application code and routes", "source": "public GitHub repository", "outcome": "Recreate the responsive transaction decoder UI in the existing TanStack project", "status": "in_progress", "next_action": "Complete styles, route metadata, and preview verification" },
     { "capability": "database schema and records", "source": "none detected", "outcome": "Not applicable; source declares no database", "status": "not_applicable", "next_action": "None" },
     { "capability": "authentication and identities", "source": "none detected", "outcome": "Not applicable; source declares no authentication", "status": "not_applicable", "next_action": "None" },
     { "capability": "authorization", "source": "none detected", "outcome": "Not applicable; source has no protected access", "status": "not_applicable", "next_action": "None" },
     { "capability": "uploaded file bytes", "source": "none detected", "outcome": "Not applicable", "status": "not_applicable", "next_action": "None" },
     { "capability": "external providers and secrets", "source": "none detected", "outcome": "Decoder is explicitly mock-backed and uses no provider credentials", "status": "preserved_mock", "next_action": "None; live chain/AI integrations are not present in source" },
-    { "capability": "public endpoints and callbacks", "source": "POST /api/decode", "outcome": "Preserve stateless mock decoder request/response semantics", "status": "in_progress", "next_action": "Port and test success and validation responses" },
+    { "capability": "public endpoints and callbacks", "source": "POST /api/decode", "outcome": "Preserve stateless mock decoder request/response semantics", "status": "in_progress", "next_action": "Test successful, risk-flagged, invalid, and malformed requests" },
     { "capability": "webhooks, schedules, and external callers", "source": "none detected", "outcome": "Not applicable", "status": "not_applicable", "next_action": "None" },
     { "capability": "cutover", "source": "none detected", "outcome": "No external service cutover required", "status": "not_applicable", "next_action": "None" },
     { "capability": "verification", "source": "preview", "outcome": "Pending end-to-end decoder verification", "status": "pending", "next_action": "Exercise valid and invalid signatures in the preview" }

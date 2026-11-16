@@ -8,6 +8,7 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "./styles/perspica.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -73,6 +74,19 @@
 }
 
 :root {
+  --p-bg: oklch(0.13 0.008 85);
+  --p-surface: oklch(0.17 0.008 85);
+  --p-foreground: oklch(0.94 0.012 88);
+  --p-muted: oklch(0.66 0.008 85);
+  --p-dim: oklch(0.47 0.008 85);
+  --p-gold: oklch(0.77 0.13 86);
+  --p-gold-light: oklch(0.9 0.09 90);
+  --p-line: color-mix(in oklab, var(--p-foreground) 12%, transparent);
+  --p-line-strong: color-mix(in oklab, var(--p-foreground) 20%, transparent);
+  --p-gold-wash: color-mix(in oklab, var(--p-gold) 8%, transparent);
+  --p-safe: oklch(0.75 0.09 150);
+  --p-alert: oklch(0.72 0.12 42);
+  --p-danger: oklch(0.68 0.14 28);
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.129 0.042 264.695);
