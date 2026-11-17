@@ -1,0 +1,1 @@
+The product will save project research, including source records, evidence, project history, and reports. Any account-specific display details would need separate profile storage; this choice does not decide whether research data itself is saved to Lovable Cloud.
