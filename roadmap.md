@@ -1,3 +1,4 @@
-- [ ] Port Perspica’s responsive decoder experience and preserve its current visual design.
-- [ ] Recreate and verify the stateless `POST /api/decode` behavior.
-- [ ] Check route metadata, relevant tests, and the final preview build.
+- [x] Stop the legacy Solana decoder migration; retain its inspected repository as reference only.
+- [ ] Establish the Perspica intelligence-platform foundation: Project URL → Discovery → Sources → Evidence → Analysis → Intelligence → Report.
+- [ ] Build one extensible Web2/Web3 project-discovery experience focused on public evidence, history, timeline, and source-backed synthesis.
+- [ ] Verify the new product flow, route metadata, and preview; do not spend credits rebuilding the decoder.
