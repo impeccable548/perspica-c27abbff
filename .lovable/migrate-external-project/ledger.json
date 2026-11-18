@@ -1,15 +1,15 @@
 {
   "source": "https://github.com/impeccable548/Perspica",
   "capabilities": [
-    { "capability": "application code and routes", "source": "public GitHub repository", "outcome": "Recreate the responsive transaction decoder UI in the existing TanStack project", "status": "in_progress", "next_action": "Complete styles, route metadata, and preview verification" },
+    { "capability": "application code and routes", "source": "public GitHub repository", "outcome": "Legacy Solana decoder retained as reference only; it does not shape the Perspica intelligence platform", "status": "legacy_reference", "next_action": "None; new product direction is defined by the approved Perspica foundation plan" },
     { "capability": "database schema and records", "source": "none detected", "outcome": "Not applicable; source declares no database", "status": "not_applicable", "next_action": "None" },
     { "capability": "authentication and identities", "source": "none detected", "outcome": "Not applicable; source declares no authentication", "status": "not_applicable", "next_action": "None" },
     { "capability": "authorization", "source": "none detected", "outcome": "Not applicable; source has no protected access", "status": "not_applicable", "next_action": "None" },
     { "capability": "uploaded file bytes", "source": "none detected", "outcome": "Not applicable", "status": "not_applicable", "next_action": "None" },
     { "capability": "external providers and secrets", "source": "none detected", "outcome": "Decoder is explicitly mock-backed and uses no provider credentials", "status": "preserved_mock", "next_action": "None; live chain/AI integrations are not present in source" },
-    { "capability": "public endpoints and callbacks", "source": "POST /api/decode", "outcome": "Preserve stateless mock decoder request/response semantics", "status": "in_progress", "next_action": "Test successful, risk-flagged, invalid, and malformed requests" },
+    { "capability": "public endpoints and callbacks", "source": "POST /api/decode", "outcome": "Legacy mock decoder endpoint is out of scope for the rebuilt product", "status": "legacy_reference", "next_action": "None; do not recreate or extend the decoder" },
     { "capability": "webhooks, schedules, and external callers", "source": "none detected", "outcome": "Not applicable", "status": "not_applicable", "next_action": "None" },
     { "capability": "cutover", "source": "none detected", "outcome": "No external service cutover required", "status": "not_applicable", "next_action": "None" },
-    { "capability": "verification", "source": "preview", "outcome": "Pending end-to-end decoder verification", "status": "pending", "next_action": "Exercise valid and invalid signatures in the preview" }
+    { "capability": "verification", "source": "preview", "outcome": "Decoder verification intentionally stopped; verify Perspica project discovery instead", "status": "legacy_reference", "next_action": "None for the decoder" }
   ]
 }

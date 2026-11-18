@@ -1,4 +1,5 @@
 - [x] Stop the legacy Solana decoder migration; retain its inspected repository as reference only.
-- [ ] Establish the Perspica intelligence-platform foundation: Project URL → Discovery → Sources → Evidence → Analysis → Intelligence → Report.
-- [ ] Build one extensible Web2/Web3 project-discovery experience focused on public evidence, history, timeline, and source-backed synthesis.
-- [ ] Verify the new product flow, route metadata, and preview; do not spend credits rebuilding the decoder.
+- [ ] Build the unified project research workspace: URL intake → discovery → sources → evidence → timeline → cited synthesis.
+- [ ] Persist each signed-in user's projects, source records, evidence, and reports in Lovable Cloud.
+- [ ] Discover public website and GitHub signals; clearly show unavailable or unchecked sources.
+- [ ] Verify the discovery flow, evidence citations, route metadata, and preview; leave the decoder out of scope.
