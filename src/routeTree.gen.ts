@@ -9,14 +9,8 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
 import { Route as ApiDecodeRouteImport } from './routes/api/decode'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ApiDecodeRoute = ApiDecodeRouteImport.update({
   id: '/api/decode',
   path: '/api/decode',
@@ -24,40 +18,29 @@ const ApiDecodeRoute = ApiDecodeRouteImport.update({
 } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof IndexRoute
   '/api/decode': typeof ApiDecodeRoute
 }
 export interface FileRoutesByTo {
-  '/': typeof IndexRoute
   '/api/decode': typeof ApiDecodeRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
-  '/': typeof IndexRoute
   '/api/decode': typeof ApiDecodeRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/api/decode'
+  fullPaths: '/api/decode'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/api/decode'
-  id: '__root__' | '/' | '/api/decode'
+  to: '/api/decode'
+  id: '__root__' | '/api/decode'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-  IndexRoute: typeof IndexRoute
   ApiDecodeRoute: typeof ApiDecodeRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/api/decode': {
       id: '/api/decode'
       path: '/api/decode'
@@ -69,7 +52,6 @@ declare module '@tanstack/react-router' {
 }
 
 const rootRouteChildren: RootRouteChildren = {
-  IndexRoute: IndexRoute,
   ApiDecodeRoute: ApiDecodeRoute,
 }
 export const routeTree = rootRouteImport
