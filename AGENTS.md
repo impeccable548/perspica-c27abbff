@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+<!-- AGENT-MEMORY:BEGIN -->
+- Keep discovery adapters separate from shared project, source, evidence, timeline, and report contracts so Web2/Web3 remain one research flow.
+- Run provider and AI work in authenticated server functions, and persist user-owned research under row-level access policies so credentials and data stay protected.
+<!-- AGENT-MEMORY:END -->
