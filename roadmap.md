@@ -1,7 +1,7 @@
-- [x] Stop the legacy Solana decoder migration; retain its inspected repository as reference only.
-- [ ] Review existing edits and workspace/backend health before continuing implementation.
-- [ ] Resume Lovable Cloud and complete the sign-in and saved-research setup.
-- [ ] Build the unified project research workspace: URL intake → discovery → sources → evidence → timeline → cited synthesis.
-- [ ] Persist each signed-in user's projects, source records, evidence, and reports in Lovable Cloud.
-- [ ] Discover public website and GitHub signals; clearly show unavailable or unchecked sources.
-- [ ] Verify the discovery flow, evidence citations, route metadata, and preview; leave the decoder out of scope.
+- [x] Stop the legacy Solana decoder migration; retain it as reference only.
+- [x] Review the existing workspace and confirm Lovable Cloud is healthy.
+- [x] Enable sign-in providers using account identity only; no extra profile data.
+- [ ] Add authenticated saved-research storage for projects, sources, evidence, and reports.
+- [ ] Build website and GitHub discovery as separate adapters in one unified research flow.
+- [ ] Show dated source evidence, project history, and a cited intelligence report.
+- [ ] Verify sign-in, project discovery, persistence, citations, route metadata, and mobile preview.
