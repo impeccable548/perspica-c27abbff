@@ -14,7 +14,184 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      project_evidence: {
+        Row: {
+          created_at: string
+          evidence_kind: string
+          excerpt: string
+          external_key: string
+          id: string
+          observed_at: string
+          project_id: string
+          published_at: string | null
+          source_id: string
+          source_url: string
+          title: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          evidence_kind: string
+          excerpt: string
+          external_key: string
+          id?: string
+          observed_at?: string
+          project_id: string
+          published_at?: string | null
+          source_id: string
+          source_url: string
+          title: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          evidence_kind?: string
+          excerpt?: string
+          external_key?: string
+          id?: string
+          observed_at?: string
+          project_id?: string
+          published_at?: string | null
+          source_id?: string
+          source_url?: string
+          title?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "project_evidence_source_owner_fk"
+            columns: ["source_id", "project_id", "user_id"]
+            isOneToOne: false
+            referencedRelation: "project_sources"
+            referencedColumns: ["id", "project_id", "user_id"]
+          },
+        ]
+      }
+      project_sources: {
+        Row: {
+          checked_at: string | null
+          created_at: string
+          detail: string | null
+          id: string
+          kind: string
+          metadata: NonNullable<Json>
+          project_id: string
+          status: string
+          title: string
+          updated_at: string
+          url: string | null
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          checked_at?: string | null
+          created_at?: string
+          detail?: string | null
+          id?: string
+          kind: string
+          metadata?: NonNullable<Json>
+          project_id: string
+          status: string
+          title: string
+          updated_at?: string
+          url?: string | null
+          user_id: string
+        }
+        Update: {
+          checked_at?: string | null
+          created_at?: string
+          detail?: string | null
+          id?: string
+          kind?: string
+          metadata?: NonNullable<Json>
+          project_id?: string
+          status?: string
+          title?: string
+          updated_at?: string
+          url?: string | null
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "project_sources_project_owner_fk"
+            columns: ["project_id", "user_id"]
+            isOneToOne: false
+            referencedRelation: "research_projects"
+            referencedColumns: ["id", "user_id"]
+          },
+        ]
+      }
+      research_projects: {
+        Row: {
+          canonical_url: string
+          created_at: string
+          id: string
+          name: string
+          summary: string | null
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          canonical_url: string
+          created_at?: string
+          id?: string
+          name: string
+          summary?: string | null
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          canonical_url?: string
+          created_at?: string
+          id?: string
+          name?: string
+          summary?: string | null
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      research_reports: {
+        Row: {
+          claims: NonNullable<Json>
+          created_at: string
+          id: string
+          project_id: string
+          summary: string
+          unknowns: NonNullable<Json>
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          claims?: NonNullable<Json>
+          created_at?: string
+          id?: string
+          project_id: string
+          summary: string
+          unknowns?: NonNullable<Json>
+          user_id: string
+        }
+        Update: {
+          claims?: NonNullable<Json>
+          created_at?: string
+          id?: string
+          project_id?: string
+          summary?: string
+          unknowns?: NonNullable<Json>
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "research_reports_project_owner_fk"
+            columns: ["project_id", "user_id"]
+            isOneToOne: false
+            referencedRelation: "research_projects"
+            referencedColumns: ["id", "user_id"]
+          },
+        ]
+      }
     }
     Views: {
       [_ in never]: never
