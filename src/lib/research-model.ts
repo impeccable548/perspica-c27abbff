@@ -1,19 +1,41 @@
 export type SourceKind = "website" | "github" | "other";
+export type SourceStatus = "available" | "unavailable" | "unchecked";
+
+export type DiscoveredEvidence = {
+  externalKey: string;
+  evidenceKind: string;
+  title: string;
+  excerpt: string;
+  publishedAt: string | null;
+};
+
+export type DiscoveredSource = {
+  kind: SourceKind;
+  url: string | null;
+  title: string;
+  status: SourceStatus;
+  detail: string | null;
+  metadata: Record<string, string | number | boolean | null>;
+  checkedAt: string | null;
+  evidence: DiscoveredEvidence[];
+};
 
 export type ProjectSource = {
   id: string;
   projectId: string;
   kind: SourceKind;
-  url: string;
+  url: string | null;
   title: string;
-  checkedAt: string;
-  status: "available" | "unavailable" | "unchecked";
+  checkedAt: string | null;
+  status: SourceStatus;
+  detail: string | null;
 };
 
 export type EvidenceItem = {
   id: string;
   sourceId: string;
   sourceUrl: string;
+  evidenceKind: string;
   title: string;
   excerpt: string;
   observedAt: string;
@@ -38,6 +60,31 @@ export type IntelligenceReport = {
   claims: SynthesisClaim[];
   unknowns: string[];
   createdAt: string;
+};
+
+export type ResearchProjectSummary = {
+  id: string;
+  canonicalUrl: string;
+  name: string;
+  summary: string | null;
+  updatedAt: string;
+  sourceCount: number;
+  evidenceCount: number;
+  latestReportAt: string | null;
+};
+
+export type ResearchProjectWorkspace = {
+  project: {
+    id: string;
+    canonicalUrl: string;
+    name: string;
+    summary: string | null;
+    createdAt: string;
+    updatedAt: string;
+  };
+  sources: ProjectSource[];
+  evidence: EvidenceItem[];
+  report: IntelligenceReport | null;
 };
 
 export type CitationIssue = {
