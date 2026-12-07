@@ -6,6 +6,7 @@ export type DiscoveredEvidence = {
   evidenceKind: string;
   title: string;
   excerpt: string;
+  sourceUrl: string;
   publishedAt: string | null;
 };
 
@@ -57,6 +58,7 @@ export type SynthesisClaim = {
 
 export type IntelligenceReport = {
   summary: string;
+  summaryEvidenceIds: string[];
   claims: SynthesisClaim[];
   unknowns: string[];
   createdAt: string;
@@ -103,6 +105,19 @@ export function getCitationIssues(
     if (claim.evidenceIds.length === 0) missingEvidenceIds.push("__missing_citation__");
     return missingEvidenceIds.length > 0 ? [{ claimId: claim.id, missingEvidenceIds }] : [];
   });
+}
+
+export function getReportCitationIssues(
+  report: Pick<IntelligenceReport, "summary" | "summaryEvidenceIds" | "claims">,
+  collectedEvidenceIds: Iterable<string>,
+): CitationIssue[] {
+  return getCitationIssues(
+    [
+      { id: "report-summary", statement: report.summary, evidenceIds: report.summaryEvidenceIds },
+      ...report.claims,
+    ],
+    collectedEvidenceIds,
+  );
 }
 
 export function normalizeProjectUrl(rawUrl: string): string {

@@ -1,0 +1,1 @@
+ALTER TABLE public.research_reports ADD COLUMN summary_evidence_ids uuid[] NOT NULL DEFAULT '{}'::uuid[];

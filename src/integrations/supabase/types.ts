@@ -160,6 +160,7 @@ export type Database = {
           id: string
           project_id: string
           summary: string
+          summary_evidence_ids: string[]
           unknowns: NonNullable<Json>
           user_id: string
         }
@@ -170,6 +171,7 @@ export type Database = {
           id?: string
           project_id: string
           summary: string
+          summary_evidence_ids?: string[]
           unknowns?: NonNullable<Json>
           user_id: string
         }
@@ -179,6 +181,7 @@ export type Database = {
           id?: string
           project_id?: string
           summary?: string
+          summary_evidence_ids?: string[]
           unknowns?: NonNullable<Json>
           user_id?: string
         }
