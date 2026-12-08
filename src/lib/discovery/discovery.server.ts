@@ -1,19 +1,6 @@
-import { getGitHubRepositoryUrl, type DiscoveredSource } from "@/lib/research-model";
+import { getGitHubRepositoryUrl } from "@/lib/research-model";
 import { inspectGitHub } from "./github.server";
 import { inspectWebsite, websiteNotProvided } from "./website.server";
-
-function websiteWithoutRepositoryLink(): DiscoveredSource {
-  return {
-    kind: "github",
-    url: null,
-    title: "GitHub",
-    status: "unchecked",
-    detail: "No public GitHub repository was found on the inspected website.",
-    metadata: {},
-    checkedAt: null,
-    evidence: [],
-  };
-}
 
 export async function discoverProject(canonicalUrl: string) {
   const directRepository = getGitHubRepositoryUrl(canonicalUrl);
@@ -22,9 +9,7 @@ export async function discoverProject(canonicalUrl: string) {
     ? website.metadata["githubRepository"]
     : null;
   const github = await inspectGitHub(directRepository ?? linkedRepository);
-  const sources = directRepository && github.status === "unchecked"
-    ? [{ ...github, ...websiteWithoutRepositoryLink(), url: null }]
-    : [website, github];
+  const sources = [website, github];
 
   const websiteDescription = website.metadata["description"];
   const githubDescription = github.metadata["description"];
@@ -40,8 +25,4 @@ export async function discoverProject(canonicalUrl: string) {
       : new URL(canonicalUrl).hostname;
 
   return { name, summary, sources };
-}
-
-export function normalizeDiscoveredRepository(url: string): string | null {
-  return getGitHubRepositoryUrl(url);
 }
