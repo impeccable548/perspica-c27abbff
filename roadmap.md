@@ -1,7 +1,7 @@
-- [x] Stop the legacy Solana decoder migration; retain it as reference only.
-- [x] Review the existing workspace and confirm Lovable Cloud is healthy.
-- [x] Enable sign-in providers using account identity only; no extra profile data.
-- [ ] Add authenticated saved-research storage for projects, sources, evidence, and reports.
-- [ ] Build website and GitHub discovery as separate adapters in one unified research flow.
-- [ ] Show dated source evidence, project history, and a cited intelligence report.
-- [ ] Verify sign-in, project discovery, persistence, citations, route metadata, and mobile preview.
+- [x] Stop the legacy Solana decoder migration; keep it as reference only.
+- [x] Confirm Lovable Cloud health and enable Google and Lovable sign-in.
+- [x] Create account-owned project, source, evidence, and report tables with row-level access rules.
+- [x] Add source-specific website and GitHub discovery, saved research, and citation checks.
+- [ ] Fix the current typecheck/build errors before adding any more scope.
+- [ ] Verify one signed-in project from URL intake through discovery, saved evidence, and a cited report.
+- [ ] Reconcile the remaining V1 estimate and roadmap with the verified result.

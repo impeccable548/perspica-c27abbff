@@ -570,7 +570,7 @@ function SourceRow({ source }: { source: ProjectSource }) {
   );
 }
 
-function EvidenceRow({ item, source, compact = false }: { item: EvidenceItem; source?: ProjectSource; compact?: boolean }) {
+function EvidenceRow({ item, source, compact = false }: { item: EvidenceItem; source?: ProjectSource | undefined; compact?: boolean | undefined }) {
   const date = item.publishedAt ?? item.observedAt;
   return (
     <article className={`evidence-row${compact ? " is-compact" : ""}`} id={`evidence-${item.id}`}>
