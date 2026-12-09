@@ -1,7 +1,8 @@
 - [x] Stop the legacy Solana decoder migration; keep it as reference only.
 - [x] Confirm Lovable Cloud health and enable Google and Lovable sign-in.
-- [x] Create account-owned project, source, evidence, and report tables with row-level access rules.
-- [x] Add source-specific website and GitHub discovery, saved research, and citation checks.
-- [ ] Fix the current typecheck/build errors before adding any more scope.
-- [ ] Verify one signed-in project from URL intake through discovery, saved evidence, and a cited report.
-- [ ] Reconcile the remaining V1 estimate and roadmap with the verified result.
+- [x] Create account-owned project, source, evidence, and cited-report tables with row-level access rules.
+- [x] Build authenticated project saving, separate website/GitHub discovery, dated evidence, and report-citation validation.
+- [x] Fix the typecheck error and verify a signed-in GitHub project through discovery, saved evidence, cited report, and reload.
+- [ ] Verify website discovery against a public project URL.
+- [ ] Run the focused citation and URL validation tests; check desktop/mobile presentation and route metadata.
+- [ ] Update the V1 completion estimate from the verified remaining work.

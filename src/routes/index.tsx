@@ -157,12 +157,12 @@ function Workspace() {
 
   const openProject = async (projectId: string) => {
     setNotice(null);
+    setActiveView("Overview");
     setIsLoadingProject(true);
     try {
       const workspace = await loadProject({ data: { projectId } });
       setSelectedProject(workspace);
       setProjectUrl(workspace.project.canonicalUrl);
-      setActiveView("Overview");
     } catch (error) {
       setNotice({ message: error instanceof Error ? error.message : "This project could not be opened.", error: true });
     } finally {
